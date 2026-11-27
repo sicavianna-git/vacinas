@@ -7,7 +7,7 @@ st.set_page_config(
     layout="wide"
 )
 
-df = pd.read_csv('/content/vacinacao2.csv')
+df = pd.read_csv('vacinacao2.csv')
 
 st.title('VACINAS: Um dashboard sobre dados de vacinação no mundo')
 
