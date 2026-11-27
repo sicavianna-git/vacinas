@@ -91,8 +91,16 @@ fig4 = px.scatter(
 )
 
 fig.update_layout(
+    title={
+        "text": "Distribuição das vacinações diárias na Ásia e na China",
+        "x": 0.5,
+        "xanchor": "center"
+    },
+    xaxis_title="Quantidade de vacinações diárias",
+    yaxis_title="Número de registros",
+    legend_title_text="Localidade",
     template="plotly_white",
-    legend_title_text="País"
+    height=550
 )
 
 fig4.show()
