@@ -90,14 +90,6 @@ fig4 = px.scatter(
     title="Evolução da vacinação contra a Covid-19"
 )
 
-fig.update_layout(
-    xaxis_title="Quantidade de vacinações diárias",
-    yaxis_title="Número de registros",
-    legend_title_text="Localidade",
-    template="plotly_white",
-    height=550
-)
-
 fig4.show()
 
 
