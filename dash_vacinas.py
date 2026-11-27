@@ -7,10 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1w2FLJ7jSIOd5Uvpb97fomlwpoeSIq8XE
 """
 
-#prática 2 de dashboard
-
-#instalação da biblioteca do streamlit
-!pip install -q streamlit
 
 import pandas as pd
 import plotly.express as px
